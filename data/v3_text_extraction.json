@@ -1,0 +1,115 @@
+{
+  "BS_Applied_Intelligence_Curriculum.pdf": {
+    "pages": 7,
+    "chars": 11207,
+    "semester_unit_headers": [
+      20,
+      20,
+      20,
+      20,
+      21,
+      18,
+      18,
+      15
+    ],
+    "semester_sum": 152,
+    "declared_total_units": [
+      "152"
+    ],
+    "declared_total_courses": [
+      "51"
+    ],
+    "internship_hours": [
+      "240",
+      "240"
+    ],
+    "retention_gwa": [
+      "2.25",
+      "2.25"
+    ],
+    "self_declared_fictional": true,
+    "category_table": []
+  },
+  "BS_Applied_Intelligence_Course_Flowchart.pdf": {
+    "pages": 2,
+    "chars": 5284,
+    "declared_units_courses": [
+      [
+        "152",
+        "51"
+      ]
+    ]
+  },
+  "UAI_Org_Chart.pdf": {
+    "pages": 1,
+    "chars": 2378,
+    "count_Chancellor": 8,
+    "count_Vice_Chancellor": 6,
+    "count_Dean": 4,
+    "count_Chair": 14,
+    "self_declared_fictional": true
+  },
+  "7-11_Branch_Directory.docx": {
+    "tables": 2,
+    "paragraphs": 799,
+    "island_summary_table": [
+      [
+        "Island",
+        "Branches",
+        "24/7 Stores",
+        "Avg. Staff per Store"
+      ],
+      [
+        "Luzon",
+        "48",
+        "35",
+        "12.4"
+      ],
+      [
+        "Visayas",
+        "26",
+        "16",
+        "12.4"
+      ],
+      [
+        "Mindanao",
+        "14",
+        "13",
+        "12.5"
+      ],
+      [
+        "TOTAL",
+        "88",
+        "64",
+        "12.4"
+      ]
+    ],
+    "branch_rows": 88,
+    "distinct_store_codes": 88,
+    "distinct_cities": 47,
+    "island_mix": {
+      "Luzon": {
+        "branches": 48,
+        "stores_247": 35,
+        "avg_staff": 12.4
+      },
+      "Visayas": {
+        "branches": 26,
+        "stores_247": 16,
+        "avg_staff": 12.4
+      },
+      "Mindanao": {
+        "branches": 14,
+        "stores_247": 13,
+        "avg_staff": 12.5
+      }
+    },
+    "island_mix_pct": {
+      "Luzon": 54.55,
+      "Visayas": 29.55,
+      "Mindanao": 15.91
+    },
+    "stores_247_total": 64,
+    "self_declared_fictional": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "7eleven_network": {
+    "real_total_stores": 4575,
+    "real_total_end_2025": 4491,
+    "corpus_branches": 88,
+    "corpus_as_pct_of_real": 1.92,
+    "real_island_mix_pct": {
+      "Luzon": 70.32,
+      "Visayas": 16.59,
+      "Mindanao": 13.09
+    },
+    "corpus_island_mix_pct": {
+      "Luzon": 54.55,
+      "Visayas": 29.55,
+      "Mindanao": 15.91
+    },
+    "delta_pp": {
+      "Luzon": -15.77,
+      "Visayas": 12.96,
+      "Mindanao": 2.82
+    },
+    "verdict": "EXTERNAL_DIVERGE (expected: corpus is synthetic)",
+    "why": "Corpus Luzon share is 15.8 pp below the real network and its Visayas share is 13.0 pp above it. The real network is ~70% Luzon; the corpus is ~55%. The corpus directory header declares all branches fictional, so this is a design choice, not an error - but any insight that leans on the island mix must not be read as a statement about the real 7-Eleven Philippines network.",
+    "citations": [
+      {
+        "total": 4575,
+        "metro_manila": 1155,
+        "luzon_excl_mm": 2062,
+        "visayas": 759,
+        "mindanao": 599,
+        "source": "https://www.gmanetwork.com/news/money/companies/995105/7-eleven-s-ph-licensor-bullish-for-h2-2026/story/",
+        "as_of": "end-March 2026"
+      },
+      {
+        "total": 4491,
+        "source": "https://www.adobomagazine.net/2026/07/7-eleven-philippines-sets-new-sales.html",
+        "as_of": "end-2025"
+      },
+      {
+        "source": "https://mb.com.ph/2026/09/03/7-eleven-speeding-up-visayas-mindanao-expansion-to-reach-5000-stores",
+        "as_of": "2026-09-03",
+        "claim": "PSC targeting 5,000th store by December 2026"
+      },
+      {
+        "source": "https://context.ph/2026/05/14/7-eleven-pushes-toward-5000-store-mark-nationwide/",
+        "as_of": "2026-05-14",
+        "claim": "Mindanao surpassed 500 stores"
+      }
+    ]
+  },
+  "borrowed_proper_nouns": {
+    "Unilever Philippines": "real - https://www.unilever.com.ph/ (accessed 2026-12-05)",
+    "URC (Universal Robina)": "real - https://www.urc.com.ph/ (accessed 2026-12-05)",
+    "Nestle Philippines": "real - trading entity of Nestle S.A. in the Philippines",
+    "Coca-Cola Beverages Philippines": "real - PH bottler of The Coca-Cola Company",
+    "verdict": "VERIFIED as real company names, used with synthetic SKUs, prices and stock levels"
+  },
+  "curriculum_benchmark": {
+    "corpus_total_units": 152,
+    "corpus_semesters": 8,
+    "corpus_has_summer_term": false,
+    "real_benchmark": "BS Computer Science, University of the East (CCS2019)",
+    "real_benchmark_units": 174,
+    "real_benchmark_terms": 9,
+    "real_benchmark_source": "https://apps.ue.edu.ph/p/curriculum.php?c=CCS2019",
+    "delta_units": -22,
+    "verdict": "PLAUSIBLE",
+    "why": "152 units over 8 semesters sits inside the normal range for a Philippine 4-year BS computing program. A comparable real BSCS runs 174 units over 9 terms including a summer practicum; the corpus programme drops the summer term, which accounts for most of the gap."
+  },
+  "self_declaration": {
+    "docx_header": "88 branches - All names, contacts, addresses and codes are fictional",
+    "xlsx_store_info": "Synthetic dataset - all products, prices and dates are fictional",
+    "curriculum_pdf": "Hypothetical sample curriculum for illustration only",
+    "org_chart_pdf": "All names and credentials are fictional",
+    "verdict": "VERIFIED - no document claims to describe a real organisation"
+  }
+}

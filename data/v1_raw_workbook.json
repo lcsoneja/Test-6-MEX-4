@@ -1,0 +1,79 @@
+{
+  "7eleven": {
+    "sku_rows": 1555,
+    "rows": 1555,
+    "units_on_hand": 77609.0,
+    "stock_value_cost": 2727742.23,
+    "retail_value": 4102995.37,
+    "units_sold_30d": 74513.0,
+    "est_revenue_30d": 4002579.84,
+    "avg_gross_margin_pct": 33.63,
+    "skus_below_25pct_margin": 189,
+    "cached_margin_cells_present": 0,
+    "out_of_stock": 1,
+    "at_or_below_reorder": 28,
+    "low_stock_value_at_risk": 5332.56,
+    "expiry_rows_parsed": 1555,
+    "expired": 66,
+    "expiring_7d_cumulative": 313,
+    "expiring_30d_cumulative": 396,
+    "expiring_0_7d": 247,
+    "expiring_0_30d": 330,
+    "active_col_counts": {
+      "Active": 1510,
+      "Discontinued": 45
+    },
+    "item_status_counts": {}
+  },
+  "mightymart": {
+    "sku_rows": 1395,
+    "rows": 1395,
+    "units_on_hand": 101345.0,
+    "stock_value_cost": 3681388.25,
+    "retail_value": 5514652.8,
+    "units_sold_30d": 127130.0,
+    "est_revenue_30d": 6862231.23,
+    "avg_gross_margin_pct": 32.92,
+    "skus_below_25pct_margin": 285,
+    "cached_margin_cells_present": 1395,
+    "out_of_stock": 0,
+    "at_or_below_reorder": 3,
+    "low_stock_value_at_risk": 543.2,
+    "expiry_rows_parsed": 1395,
+    "expired": 0,
+    "expiring_7d_cumulative": 281,
+    "expiring_30d_cumulative": 694,
+    "expiring_0_7d": 281,
+    "expiring_0_30d": 694,
+    "active_col_counts": {
+      "Yes": 1381,
+      "No": 14
+    },
+    "item_status_counts": {
+      "Active": 1378,
+      "Reorder": 3,
+      "Discontinued": 14
+    }
+  },
+  "7eleven_sales_analysis_days": 30,
+  "7eleven_sales_analysis_daily_sum": 31468,
+  "7eleven_deliveries_status": {
+    "Received": 120,
+    "In Transit": 40,
+    "Pending": 20
+  },
+  "7eleven_deliveries_rows": 180,
+  "docx": {
+    "paragraphs": 1262,
+    "chars": 69357,
+    "distinct_branch_codes": 88,
+    "paragraphs_24_7": 65,
+    "count_Luzon": 87,
+    "count_Visayas": 115,
+    "count_Mindanao": 59,
+    "count_Flagship": 13,
+    "count_Compact": 22,
+    "count_Kiosk": 4,
+    "count_Standard": 49
+  }
+}

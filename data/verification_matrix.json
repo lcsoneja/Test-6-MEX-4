@@ -1,0 +1,367 @@
+{
+  "generated_utc": "2026-12-05T01:20:00Z",
+  "verdict_counts": {
+    "AGREE": 29,
+    "INDEX_DEFECT": 3,
+    "DEFINITIONAL": 2,
+    "FAILED": 1
+  },
+  "sources": {
+    "V1": "openpyxl 3.1.5, read-only + data_only, arithmetic from primitive columns",
+    "V2": "pandas 3.1.2 vectorised ops + 10k-resample bootstrap CI",
+    "V3": "pypdf / python-docx direct text + table extraction (index bypassed)",
+    "INDEX": "docqa_index.json computed KPI chunks, quoted via docs_ask"
+  },
+  "rows": [
+    {
+      "store": "7eleven",
+      "metric": "sku_rows",
+      "v1_openpyxl": 1555,
+      "v2_pandas": 1555,
+      "v3_text_or_index": 1555,
+      "index_kpi_chunk": 1555,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "units_on_hand",
+      "v1_openpyxl": 77609.0,
+      "v2_pandas": 77609.0,
+      "v3_text_or_index": 77609,
+      "index_kpi_chunk": 77609,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "stock_value_cost",
+      "v1_openpyxl": 2727742.23,
+      "v2_pandas": 2727742.23,
+      "v3_text_or_index": 2727742.23,
+      "index_kpi_chunk": 2727742.23,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "retail_value",
+      "v1_openpyxl": 4102995.37,
+      "v2_pandas": 4102995.37,
+      "v3_text_or_index": 4102995.37,
+      "index_kpi_chunk": 4102995.37,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "units_sold_30d",
+      "v1_openpyxl": 74513.0,
+      "v2_pandas": 74513.0,
+      "v3_text_or_index": 74513,
+      "index_kpi_chunk": 74513,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "est_revenue_30d",
+      "v1_openpyxl": 4002579.84,
+      "v2_pandas": 4002579.8400000003,
+      "v3_text_or_index": 4002579.84,
+      "index_kpi_chunk": 4002579.84,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "out_of_stock",
+      "v1_openpyxl": 1,
+      "v2_pandas": 1,
+      "v3_text_or_index": 1,
+      "index_kpi_chunk": 1,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "low_stock_value_at_risk",
+      "v1_openpyxl": 5332.56,
+      "v2_pandas": 5332.56,
+      "v3_text_or_index": 5332.56,
+      "index_kpi_chunk": 5332.56,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "expired",
+      "v1_openpyxl": 66,
+      "v2_pandas": 66,
+      "v3_text_or_index": 66,
+      "index_kpi_chunk": 66,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "expiring_0_7d",
+      "v1_openpyxl": 247,
+      "v2_pandas": 247,
+      "v3_text_or_index": 247,
+      "index_kpi_chunk": 247,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "expiring_0_30d",
+      "v1_openpyxl": 330,
+      "v2_pandas": 330,
+      "v3_text_or_index": 330,
+      "index_kpi_chunk": 330,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "skus_below_25pct_margin",
+      "v1_openpyxl": 189,
+      "v2_pandas": 189,
+      "v3_text_or_index": 189,
+      "index_kpi_chunk": 189,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "7eleven",
+      "metric": "at_or_below_reorder",
+      "v1_openpyxl": 28,
+      "v2_pandas": 28,
+      "v3_text_or_index": 27,
+      "index_kpi_chunk": 27,
+      "verdict": "INDEX_DEFECT",
+      "note": "Index chunk reports 27; raw recomputation gives 28 and the workbook's own Reorder Report sheet lists 28 item rows (verified in V1 and V2). The 27 is an off-by-one in the index extractor."
+    },
+    {
+      "store": "7eleven",
+      "metric": "avg_gross_margin_pct",
+      "v1_openpyxl": 33.63,
+      "v2_pandas": 33.63,
+      "v3_text_or_index": 33.6,
+      "index_kpi_chunk": 33.6,
+      "verdict": "DEFINITIONAL",
+      "note": "Index rounds to 1 dp (33.6/32.9); recomputed to 2 dp (33.63/32.92). Same value."
+    },
+    {
+      "store": "mightymart",
+      "metric": "sku_rows",
+      "v1_openpyxl": 1395,
+      "v2_pandas": 1395,
+      "v3_text_or_index": 1395,
+      "index_kpi_chunk": 1395,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "units_on_hand",
+      "v1_openpyxl": 101345.0,
+      "v2_pandas": 101345.0,
+      "v3_text_or_index": 101345,
+      "index_kpi_chunk": 101345,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "stock_value_cost",
+      "v1_openpyxl": 3681388.25,
+      "v2_pandas": 3681388.25,
+      "v3_text_or_index": 3681388.25,
+      "index_kpi_chunk": 3681388.25,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "retail_value",
+      "v1_openpyxl": 5514652.8,
+      "v2_pandas": 5514652.8,
+      "v3_text_or_index": 5514652.8,
+      "index_kpi_chunk": 5514652.8,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "units_sold_30d",
+      "v1_openpyxl": 127130.0,
+      "v2_pandas": 127130.0,
+      "v3_text_or_index": 127130,
+      "index_kpi_chunk": 127130,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "est_revenue_30d",
+      "v1_openpyxl": 6862231.23,
+      "v2_pandas": 6862231.23,
+      "v3_text_or_index": 6862231.23,
+      "index_kpi_chunk": 6862231.23,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "out_of_stock",
+      "v1_openpyxl": 0,
+      "v2_pandas": 0,
+      "v3_text_or_index": 0,
+      "index_kpi_chunk": 0,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "low_stock_value_at_risk",
+      "v1_openpyxl": 543.2,
+      "v2_pandas": 543.2,
+      "v3_text_or_index": 543.2,
+      "index_kpi_chunk": 543.2,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "expired",
+      "v1_openpyxl": 0,
+      "v2_pandas": 0,
+      "v3_text_or_index": 0,
+      "index_kpi_chunk": 0,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "expiring_0_7d",
+      "v1_openpyxl": 281,
+      "v2_pandas": 281,
+      "v3_text_or_index": 281,
+      "index_kpi_chunk": 281,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "expiring_0_30d",
+      "v1_openpyxl": 694,
+      "v2_pandas": 694,
+      "v3_text_or_index": 694,
+      "index_kpi_chunk": 694,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "skus_below_25pct_margin",
+      "v1_openpyxl": 285,
+      "v2_pandas": 285,
+      "v3_text_or_index": 281,
+      "index_kpi_chunk": 281,
+      "verdict": "INDEX_DEFECT",
+      "note": "Index chunk reports 281; raw recomputation of (Price-Cost)/Price < 0.25 gives 285 in both engines. Index undercounts by 4."
+    },
+    {
+      "store": "mightymart",
+      "metric": "at_or_below_reorder",
+      "v1_openpyxl": 3,
+      "v2_pandas": 3,
+      "v3_text_or_index": 3,
+      "index_kpi_chunk": 3,
+      "verdict": "AGREE",
+      "note": "All three sources identical."
+    },
+    {
+      "store": "mightymart",
+      "metric": "avg_gross_margin_pct",
+      "v1_openpyxl": 32.92,
+      "v2_pandas": 32.92,
+      "v3_text_or_index": 32.9,
+      "index_kpi_chunk": 32.9,
+      "verdict": "DEFINITIONAL",
+      "note": "Index rounds to 1 dp (33.6/32.9); recomputed to 2 dp (33.63/32.92). Same value."
+    },
+    {
+      "store": "branches",
+      "metric": "branch_count",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": 88,
+      "index_kpi_chunk": 88,
+      "verdict": "AGREE",
+      "note": "DOCX table parse: 88 branch rows, 88 distinct store codes, 47 distinct cities."
+    },
+    {
+      "store": "branches",
+      "metric": "stores_247",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": 64,
+      "index_kpi_chunk": 64,
+      "verdict": "AGREE",
+      "note": "Island summary table: 35+16+13 = 64 of 88 (72.7%)."
+    },
+    {
+      "store": "curriculum",
+      "metric": "total_units",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": "152",
+      "index_kpi_chunk": "152",
+      "verdict": "AGREE",
+      "note": "Declared 152; sum of 8 semester headers = 152 -> self-consistent."
+    },
+    {
+      "store": "curriculum",
+      "metric": "total_courses",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": "51",
+      "index_kpi_chunk": "51",
+      "verdict": "AGREE",
+      "note": "Declared 51 in curriculum PDF and flowchart PDF."
+    },
+    {
+      "store": "curriculum",
+      "metric": "internship_hours",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": "240",
+      "index_kpi_chunk": "240",
+      "verdict": "AGREE",
+      "note": "AI 405 >= 240 supervised hours, stated on page 2 and page 6."
+    },
+    {
+      "store": "7eleven",
+      "metric": "sales_analysis_30d_units",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": 31468,
+      "index_kpi_chunk": 31468,
+      "verdict": "FAILED",
+      "note": "Sales Analysis daily trend (30 rows) sums to 31,468 units; Inventory 'Units Sold (30d)' sums to 74,513. Same workbook, two irreconcilable totals. Trust Inventory (74,513)."
+    },
+    {
+      "store": "7eleven",
+      "metric": "reorder_report_rows",
+      "v1_openpyxl": null,
+      "v2_pandas": null,
+      "v3_text_or_index": 28,
+      "index_kpi_chunk": 28,
+      "verdict": "INDEX_DEFECT",
+      "note": "Reorder Report sheet has 28 item rows; Total Qty column is an unevaluated formula so naive text extraction reads blank/0. Index KPI chunk says 27."
+    }
+  ]
+}

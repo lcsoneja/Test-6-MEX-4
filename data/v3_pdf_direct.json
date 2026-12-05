@@ -1,0 +1,41 @@
+{
+  "BS_Applied_Intelligence_Curriculum.pdf": {
+    "pages": 7,
+    "chars": 11207,
+    "semester_unit_headers": [
+      20,
+      20,
+      20,
+      20,
+      21,
+      18,
+      18,
+      15
+    ],
+    "semester_sum": 152,
+    "declared_total_units": [
+      "152"
+    ],
+    "declared_total_courses": [
+      "51"
+    ]
+  },
+  "BS_Applied_Intelligence_Course_Flowchart.pdf": {
+    "pages": 2,
+    "chars": 5284,
+    "declared": [
+      [
+        "152",
+        "51"
+      ]
+    ]
+  },
+  "UAI_Org_Chart.pdf": {
+    "pages": 1,
+    "chars": 2378,
+    "count_Chancellor": 8,
+    "count_Vice_Chancellor": 6,
+    "count_Dean": 4,
+    "count_Chair": 14
+  }
+}
